@@ -18,3 +18,8 @@ Our app dynamically generates distinct routes for 13 different languages. Waitin
    ```bash
    python indexnow_submit.py
 
+📝 Why use this instead of Webmaster Tools?
+Manually logging into Bing or Yandex Webmaster UI every time you publish a blog post or release a new feature is tedious. This script can be triggered as a post-build step in your CI/CD pipeline (e.g., GitHub Actions, Vercel, or Node.js scripts) to fully automate your SEO strategy.
+
+License
+MIT
